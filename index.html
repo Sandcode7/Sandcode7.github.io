@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocky Ariel Sandy | Portofolio</title>
+  <meta name="claude:search" content="Website portofolio pribadi satu halaman berbahasa Indonesia untuk mahasiswa Fisika. Berisi profil, riwayat pendidikan, hobi, prestasi, sertifikasi, proyek, dan linimasa kegiatan kuliah, bernuansa biru gelap dan cyan.">
+  <meta name="description" content="Portofolio Ocky Ariel Sandy, mahasiswa Fisika Universitas Negeri Malang.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // EDIT WARNA & FONT DI SINI
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            utama: { DEFAULT: '#0B1F4B', muda: '#163372' },
+            aksen: { DEFAULT: '#06B6D4', tua: '#0E7490', muda: '#ECFEFF' }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            judul: ['"Space Grotesk"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Hanya animasi dan efek khusus */
+    .js .muncul { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .js .muncul.tampil { opacity: 1; transform: none; }
+    .kisi {
+      background-image: linear-gradient(rgba(11,31,75,.06) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(11,31,75,.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+      -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%);
+      mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%);
+    }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    .orbit { animation: orbit 18s linear infinite; }
+    .orbit-balik { animation: orbit 28s linear infinite reverse; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      .orbit, .orbit-balik { animation: none; }
+      .js .muncul { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-white font-sans text-slate-600 antialiased overflow-x-hidden">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+      <a href="#profil" class="font-judul text-lg font-bold text-utama">Ocky Ariel Sandy<span class="text-aksen">.</span></a>
+      <ul id="menu-desktop" class="hidden items-center gap-7 text-sm font-semibold lg:flex"></ul>
+      <button id="tombol-menu" type="button" class="rounded-lg p-2 text-utama hover:bg-aksen-muda lg:hidden" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-hp">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <ul id="menu-hp" class="hidden border-t border-slate-100 bg-white px-5 py-3 text-sm font-semibold lg:hidden"></ul>
+  </header>
+
+  <main>
+    <!-- ================= PROFIL ================= -->
+    <section id="profil" class="relative scroll-mt-16 overflow-hidden pt-28 pb-20 sm:pt-36">
+      <div class="kisi absolute inset-0" aria-hidden="true"></div>
+      <div class="relative mx-auto flex max-w-6xl flex-col-reverse items-center gap-12 px-5 md:flex-row md:justify-between">
+        <div class="muncul text-center md:text-left">
+          <p data-teks="profil.peran" class="mb-4 inline-block rounded-full bg-aksen-muda px-4 py-1.5 text-sm font-bold text-aksen-tua"></p>
+          <h1 class="font-judul text-5xl font-bold leading-[1.05] tracking-tight text-utama sm:text-7xl">Ocky Ariel<br>Sandy</h1>
+          <p data-teks="profil.kampus" class="mt-5 text-lg"></p>
+          <div class="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
+            <!-- EDIT LINK MEDIA SOSIAL (ada juga di footer) -->
+            <a href="https://github.com/Sandcode7" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-utama px-6 py-3 font-semibold text-white transition hover:-translate-y-1 hover:bg-utama-muda hover:shadow-lg">GitHub</a>
+            <a href="https://instagram.com/a_sandy16" target="_blank" rel="noopener noreferrer" class="rounded-xl border-2 border-aksen px-6 py-3 font-semibold text-utama transition hover:-translate-y-1 hover:bg-aksen-muda hover:shadow-lg">Instagram</a>
+          </div>
+        </div>
+
+        <div class="muncul relative h-64 w-64 shrink-0 sm:h-80 sm:w-80">
+          <div class="orbit absolute inset-0 rounded-full border border-aksen/50" aria-hidden="true">
+            <span class="absolute left-1/2 -top-1.5 h-3 w-3 rounded-full bg-aksen"></span>
+          </div>
+          <div class="orbit-balik absolute inset-4 rounded-full border border-dashed border-utama/30" aria-hidden="true">
+            <span class="absolute -bottom-1 left-1/2 h-2 w-2 rounded-full bg-utama"></span>
+          </div>
+          <div class="absolute inset-8 overflow-hidden rounded-full bg-gradient-to-br from-utama to-utama-muda shadow-2xl shadow-utama/30">
+            <!-- Inisial: otomatis terlihat kalau foto.jpg belum ada -->
+            <span class="absolute inset-0 flex items-center justify-center font-judul text-5xl font-bold text-white">OAS</span>
+            <!-- GANTI FOTO DI SINI: upload file foto.jpg -->
+            <img src="foto.jpg" alt="Foto Ocky Ariel Sandy" class="relative h-full w-full object-cover" onerror="this.remove()">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TENTANG ================= -->
+    <section id="tentang" class="scroll-mt-16 bg-utama py-20 text-white">
+      <div class="muncul mx-auto max-w-3xl px-5">
+        <h2 data-teks="judul.tentang" class="font-judul text-3xl font-bold sm:text-4xl"></h2>
+        <div class="mt-4 h-1 w-14 rounded bg-aksen"></div>
+        <p data-teks="tentang" class="mt-8 text-lg leading-relaxed text-slate-200"></p>
+      </div>
+    </section>
+
+    <!-- ================= PENDIDIKAN ================= -->
+    <section id="pendidikan" class="scroll-mt-16 py-20">
+      <div class="mx-auto max-w-3xl px-5">
+        <h2 data-teks="judul.pendidikan" class="muncul font-judul text-3xl font-bold text-utama sm:text-4xl"></h2>
+        <div class="mt-4 h-1 w-14 rounded bg-aksen"></div>
+        <ol id="daftar-pendidikan" class="mt-10 ml-2 border-l-2 border-slate-200"></ol>
+      </div>
+    </section>
+
+    <!-- ================= HOBI ================= -->
+    <section id="hobi" class="scroll-mt-16 bg-slate-50 py-20">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 data-teks="judul.hobi" class="muncul font-judul text-3xl font-bold text-utama sm:text-4xl"></h2>
+        <div class="mt-4 h-1 w-14 rounded bg-aksen"></div>
+        <div id="daftar-hobi" class="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- ================= PORTOFOLIO ================= -->
+    <section id="portofolio" class="scroll-mt-16 py-20">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 data-teks="judul.portofolio" class="muncul font-judul text-3xl font-bold text-utama sm:text-4xl"></h2>
+        <div class="mt-4 h-1 w-14 rounded bg-aksen"></div>
+
+        <h3 data-teks="judul.prestasi" class="muncul mt-12 font-judul text-2xl font-bold text-utama"></h3>
+        <div id="daftar-prestasi" class="mt-6 grid gap-6 sm:grid-cols-2"></div>
+
+        <h3 data-teks="judul.sertifikasi" class="muncul mt-14 font-judul text-2xl font-bold text-utama"></h3>
+        <div id="daftar-sertifikasi" class="mt-6 grid gap-6 sm:grid-cols-2"></div>
+
+        <h3 data-teks="judul.proyek" class="muncul mt-14 font-judul text-2xl font-bold text-utama"></h3>
+        <div id="daftar-proyek" class="mt-6 grid gap-6 sm:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <!-- ================= KEGIATAN ================= -->
+    <section id="kegiatan" class="scroll-mt-16 bg-slate-50 py-20">
+      <div class="mx-auto max-w-3xl px-5">
+        <h2 data-teks="judul.kegiatan" class="muncul font-judul text-3xl font-bold text-utama sm:text-4xl"></h2>
+        <div class="mt-4 h-1 w-14 rounded bg-aksen"></div>
+        <ol id="daftar-kegiatan" class="mt-10 ml-2 border-l-2 border-slate-200"></ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-utama py-10 text-white">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 sm:flex-row">
+      <p class="font-semibold">&copy; <span id="tahun">2026</span> Ocky Ariel Sandy</p>
+      <div class="flex gap-6 text-sm font-semibold">
+        <a href="https://github.com/Sandcode7" target="_blank" rel="noopener noreferrer" class="hover:text-aksen">GitHub</a>
+        <a href="https://instagram.com/a_sandy16" target="_blank" rel="noopener noreferrer" class="hover:text-aksen">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  /* =====================================================================
+     EDIT SEMUA ISI WEBSITE DI SINI
+     - Ganti semua teks dalam [kurung siku].
+     - Foto: taruh file di folder yang sama dengan index.html.
+       Nama file harus persis sama (huruf besar/kecil berpengaruh).
+     - Menambah item: salin satu blok { ... }, lalu pisahkan dengan koma.
+     - Versi Inggris: salin seluruh blok "id" menjadi "en", terjemahkan,
+       lalu ubah BAHASA menjadi 'en'.
+     ===================================================================== */
+  const BAHASA = 'id';
+
+  const TEKS = {
+    id: {
+      menu: { profil: 'Profil', tentang: 'Tentang', pendidikan: 'Pendidikan', hobi: 'Hobi', portofolio: 'Portofolio', kegiatan: 'Kegiatan' },
+      judul: {
+        tentang: 'Tentang Saya', pendidikan: 'Riwayat Pendidikan', hobi: 'Hobi', portofolio: 'Portofolio',
+        prestasi: 'Prestasi', sertifikasi: 'Sertifikasi', proyek: 'Proyek', kegiatan: 'Kegiatan Kuliah'
+      },
+      label: { semester: 'Semester', segera: 'Segera', github: 'Lihat di GitHub', penerbit: 'Penerbit', foto: 'Foto belum diupload' },
+
+      profil: { peran: 'Mahasiswa Fisika', kampus: 'Universitas Negeri Malang, Angkatan 2026' },
+
+      // EDIT: cerita singkat (siapa kamu, kenapa fisika, target ke depan)
+      tentang: '[Saya Ocky Ariel Sandy, mahasiswa program studi Fisika di Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), Universitas Negeri Malang (UM). Lahir sebagai anak pertama dari dua bersaudara di tengah keluarga sederhana membentuk etos kerja yang kuat dalam diri saya untuk meraih pendidikan setinggi-tingginya, yang salah satunya kini saya tempuh melalui upaya aktif mencari dukungan beasiswa. Saya memilih jurusan Fisika karena ketertarikan mendalam pada prinsip fundamental kelistrikan, sistem instrumentasi dan kontrol, serta pemrograman mikrokontroler sebagai fondasi teknologi modern. Dalam perjalanan akademik ini, saya menargetkan untuk mengikuti program CERN Summer Student pada semester 6 sebagai batu loncatan riset internasional, sekaligus terus mengasah keahlian praktis di bidang rekayasa sistem dan otomasi agar kelak siap berkarier sebagai insinyur profesional di industri minyak dan gas maupun semikonduktor, sembari mewujudkan misi sosial di bidang literasi dan pendidikan.]',
+
+      // EDIT: urutkan dari yang paling lama
+      pendidikan: [
+        { tahun: '[2013 - 2019]', nama: '[SDN MOJOSARI]', ket: 'Sekolah Dasar' },
+        { tahun: '[2019 - 2022]', nama: '[SMPN 1 NGORO]', ket: 'Sekolah Menengah Pertama' },
+        { tahun: '[2022 - 2025]', nama: '[SMKN 1 PUNGGING]', ket: 'Teknik Komputer dan Jaringan (TKJ)' },
+        { tahun: '2026 - Sekarang', nama: 'Universitas Negeri Malang', ket: 'S1 Fisika, FMIPA' }
+      ],
+
+      // EDIT: pilihan ikon = buku, kode, musik, game, olahraga, kamera
+      hobi: [
+        { ikon: 'buku', nama: '[Membaca]' },
+        { ikon: 'kode', nama: '[Eksplor hal baru]' },
+        { ikon: 'musik', nama: '[Mendengar musik]' },
+        { ikon: 'game', nama: '[Main game]' }
+      ],
+
+      // EDIT: detail lomba
+      prestasi: [
+        { nama: '[Seminar Worione]', tahun: '[2026]', ket: '[Peringkat 2. Sebagai ketua tim]', foto: 'prestasi1.jpg' },
+        { nama: '[SIGMA VOL 1 DPM UM]', tahun: '[2026]', ket: '[Peringkat 2, tingkat Nasional. Diraih di Semester 1.]', foto: 'prestasi2.jpg' }
+      ],
+
+      // EDIT: sertifikat LSP
+      sertifikasi: [
+        { nama: '[Network Administrator Madya]', penerbit: 'Lembaga Sertifikasi Profesi (LSP) [BNSP]', tahun: '[2025]', foto: 'sertifikat.jpg' }
+      ],
+
+      // EDIT: ganti "link" dengan alamat repositori proyek
+      proyek: [
+        {
+          judul: 'Detektor Gas LPG',
+          ket: 'Alat pendeteksi kebocoran gas LPG menggunakan sensor MQ-6 yang dibaca oleh mikrokontroler ESP32.',
+          teknologi: ['ESP32', 'Sensor MQ-6'],
+          link: 'https://github.com/Sandcode7',
+          foto: 'proyek-lpg.jpg'
+        }
+      ],
+
+      // EDIT: isi kegiatan tiap semester. Semester kosong cukup biarkan {}
+      kegiatan: [
+        { judul: '[Fondasi Elektronika, Tim Riset & Kompetisi Esai]', ket: '[Memulai perjalanan sebagai maba Fisika FMIPA UM dengan fokus pada dasar instrumentasi, pemrograman mikrokontroler (ESP32), dan bergabung dalam tim riset elektrikal. Di luar laboratorium, saya juga aktif menulis dan berhasil meraih Juara 2 lomba esai tingkat nasional.]', foto: 'semester1.jpg' },
+        {}, {}, {}, {}, {}, {}, {}
+      ]
+    }
+  };
+
+  // EDIT: naikkan angka ini setiap masuk semester baru (1 sampai 8)
+  const SEMESTER_SEKARANG = 1;
+
+  /* ============ Di bawah ini tidak perlu diedit ============ */
+  const T = TEKS[BAHASA];
+  document.documentElement.lang = BAHASA;
+  const $ = (id) => document.getElementById(id);
+
+  document.querySelectorAll('[data-teks]').forEach((el) => {
+    el.textContent = el.dataset.teks.split('.').reduce((o, k) => o[k], T);
+  });
+
+  const tautan = (kelas) => Object.entries(T.menu)
+    .map(([id, nama]) => `<li><a href="#${id}" class="${kelas}">${nama}</a></li>`).join('');
+  $('menu-desktop').innerHTML = tautan('text-slate-600 transition hover:text-aksen-tua');
+  $('menu-hp').innerHTML = tautan('block rounded-lg px-3 py-2.5 text-utama hover:bg-aksen-muda');
+
+  const KARTU = 'muncul rounded-2xl border border-slate-100 bg-white shadow-md shadow-slate-200/70';
+  const ANGKAT = 'h-full overflow-hidden rounded-2xl transition duration-300 hover:-translate-y-1.5 hover:shadow-xl';
+  // Bungkus luar menangani animasi muncul, bagian dalam menangani efek terangkat
+  const kartu = (isi) => `<article class="muncul"><div class="${ANGKAT} border border-slate-100 bg-white shadow-md shadow-slate-200/70">${isi}</div></article>`;
+
+  const foto = (file, alt, pas = 'object-cover') => `
+    <div class="relative aspect-video overflow-hidden bg-slate-100">
+      <div class="absolute inset-0 flex flex-col items-center justify-center gap-1 text-center text-xs text-slate-500">
+        <span>${T.label.foto}</span><span class="font-mono">${file}</span>
+      </div>
+      <img src="${file}" alt="${alt}" loading="lazy" class="relative h-full w-full bg-slate-100 ${pas}" onerror="this.remove()">
+    </div>`;
+
+  const titik = (aktif) =>
+    `<span class="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-4 border-white ${aktif ? 'bg-aksen ring-2 ring-aksen/30' : 'bg-slate-300'}"></span>`;
+
+  $('daftar-pendidikan').innerHTML = T.pendidikan.map((p) => `
+    <li class="relative pb-8 pl-8 last:pb-0">
+      ${titik(true)}
+      <div class="${KARTU} p-5">
+        <p class="text-sm font-bold text-aksen-tua">${p.tahun}</p>
+        <h3 class="mt-1 font-judul text-lg font-bold text-utama">${p.nama}</h3>
+        <p class="text-sm">${p.ket}</p>
+      </div>
+    </li>`).join('');
+
+  const svg = (d) => `<svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const IKON = {
+    buku: svg('<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>'),
+    kode: svg('<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>'),
+    musik: svg('<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'),
+    game: svg('<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4M16 11.5h.01M18 14h.01"/>'),
+    olahraga: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'),
+    kamera: svg('<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>')
+  };
+
+  $('daftar-hobi').innerHTML = T.hobi.map((h) => kartu(`
+    <div class="flex flex-col items-center gap-3 p-6 text-center">
+      <span class="rounded-xl bg-aksen-muda p-3 text-aksen-tua">${IKON[h.ikon] || IKON.buku}</span>
+      <h3 class="font-semibold text-utama">${h.nama}</h3>
+    </div>`)).join('');
+
+  const lencana = (t) => `<span class="rounded-full bg-aksen-muda px-3 py-1 text-xs font-bold text-aksen-tua">${t}</span>`;
+
+  $('daftar-prestasi').innerHTML = T.prestasi.map((p) => kartu(`
+    ${foto(p.foto, p.nama)}
+    <div class="p-6">
+      ${lencana(p.tahun)}
+      <h4 class="mt-3 font-judul text-lg font-bold text-utama">${p.nama}</h4>
+      <p class="mt-2 text-sm leading-relaxed">${p.ket}</p>
+    </div>`)).join('');
+
+  $('daftar-sertifikasi').innerHTML = T.sertifikasi.map((s) => kartu(`
+    ${foto(s.foto, s.nama, 'object-contain')}
+    <div class="p-6">
+      ${lencana(s.tahun)}
+      <h4 class="mt-3 font-judul text-lg font-bold text-utama">${s.nama}</h4>
+      <p class="mt-2 text-sm">${T.label.penerbit}: ${s.penerbit}</p>
+    </div>`)).join('');
+
+  $('daftar-proyek').innerHTML = T.proyek.map((p) => kartu(`
+    ${foto(p.foto, p.judul)}
+    <div class="p-6">
+      <h4 class="font-judul text-lg font-bold text-utama">${p.judul}</h4>
+      <p class="mt-2 text-sm leading-relaxed">${p.ket}</p>
+      <div class="mt-4 flex flex-wrap gap-2">${p.teknologi.map(lencana).join('')}</div>
+      <a href="${p.link}" target="_blank" rel="noopener noreferrer" class="mt-5 inline-block rounded-lg bg-utama px-4 py-2 text-sm font-semibold text-white hover:bg-utama-muda">${T.label.github}</a>
+    </div>`)).join('');
+
+  $('daftar-kegiatan').innerHTML = T.kegiatan.map((k, i) => {
+    const nomor = i + 1;
+    const jalan = nomor <= SEMESTER_SEKARANG;
+    const isi = jalan
+      ? `<div class="muncul overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-md shadow-slate-200/70">
+           ${k.foto ? foto(k.foto, k.judul || '') : ''}
+           <div class="p-5">
+             <p class="text-sm font-bold text-aksen-tua">${T.label.semester} ${nomor}</p>
+             <h3 class="mt-1 font-judul text-lg font-bold text-utama">${k.judul || '-'}</h3>
+             <p class="mt-1 text-sm leading-relaxed">${k.ket || ''}</p>
+           </div>
+         </div>`
+      : `<div class="muncul">
+           <div class="flex items-center justify-between rounded-2xl border border-dashed border-slate-300 px-5 py-4 opacity-60">
+             <span class="font-judul font-bold text-slate-600">${T.label.semester} ${nomor}</span>
+             <span class="text-sm font-semibold">${T.label.segera}</span>
+           </div>
+         </div>`;
+    return `<li class="relative pb-6 pl-8 last:pb-0">${titik(jalan)}${isi}</li>`;
+  }).join('');
+
+  // Menu hamburger
+  const tombol = $('tombol-menu');
+  const menuHp = $('menu-hp');
+  const aturMenu = (buka) => {
+    menuHp.classList.toggle('hidden', !buka);
+    tombol.setAttribute('aria-expanded', buka);
+    tombol.setAttribute('aria-label', buka ? 'Tutup menu' : 'Buka menu');
+  };
+  tombol.addEventListener('click', () => aturMenu(menuHp.classList.contains('hidden')));
+  menuHp.addEventListener('click', (e) => { if (e.target.closest('a')) aturMenu(false); });
+
+  $('tahun').textContent = new Date().getFullYear();
+
+  // Animasi muncul saat scroll
+  const elemen = document.querySelectorAll('.muncul');
+  if ('IntersectionObserver' in window) {
+    const pengamat = new IntersectionObserver((daftar) => {
+      daftar.forEach((d) => {
+        if (d.isIntersecting) { d.target.classList.add('tampil'); pengamat.unobserve(d.target); }
+      });
+    }, { threshold: 0.1 });
+    elemen.forEach((el) => pengamat.observe(el));
+  } else {
+    elemen.forEach((el) => el.classList.add('tampil'));
+  }
+  </script>
+</body>
+</html>
