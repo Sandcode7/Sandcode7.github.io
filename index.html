@@ -328,7 +328,6 @@
     const jalan = nomor <= SEMESTER_SEKARANG;
     const isi = jalan
       ? `<div class="muncul overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-md shadow-slate-200/70">
-           ${k.foto ? foto(k.foto, k.judul || '') : ''}
            <div class="p-5">
              <p class="text-sm font-bold text-aksen-tua">${T.label.semester} ${nomor}</p>
              <h3 class="mt-1 font-judul text-lg font-bold text-utama">${k.judul || '-'}</h3>
